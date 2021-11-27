@@ -47,7 +47,7 @@ try:
 except:
     primero = "error"
 if primero == "error":
-    print("Tonto")
+    print("loser")
     exit()
 
 segundo = input("Ingrese otro número: ")
