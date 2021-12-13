@@ -7,18 +7,16 @@ print("Nombre de jugador 2")
 jugador2= str(input())
 
 listajugador1 = []
-
-num = random.randint(1,6)
 n=0
-listajugador1.append(num)
-num1=listajugador1.index(n)
-num2=listajugador1.index(n+1)
+for i in range(2);
+    num = random.randint(1,6)
+    listajugador1.append(num)
 while num 1 != num2:
     n+=1
     num= random.randint(1,6)
     listajugador1.append(num)
-    num1=listajugador1.index(n)
-    num2=listajugador1.index(n+1)
+    valor1=listajugador1.index(n)
+    valor2=listajugador1.index(n-1)
     print(listajugador1)
-if num1 == num2
-    print(f"Tu puntuación es {n}")
+if valor1 == valor2
+    print(f"La puntuacion de {jugador1} es {n}")
