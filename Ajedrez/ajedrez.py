@@ -160,8 +160,18 @@ class Ajedrez():
                             self.jugando = 0
                         print('Aqui hay una ficha, prueba con otra casilla.')
                         return aj.movimiento()
-                self.tablero[int(x2)][int(y2)] = self.tablero[int(x)][int(y)]
-                self.tablero[int(x)][int(y)] = '   '
+                es_torre = False
+                if ord(self.tablero[int(x)][int(y)][1:2]) == 9814 or ord(self.tablero[int(x)][int(y)][1:2]) == 9820:
+                    if x2 == x or y2 == y:
+                        self.tablero[int(x2)][int(y2)] = self.tablero[int(x)][int(y)]
+                        self.tablero[int(x)][int(y)] = '   '
+                        es_torre = True
+                    else:
+                        print('El caballo no puede realizar este movimiento.')
+                        return aj.movimiento()
+                if not es_torre:
+                    self.tablero[int(x2)][int(y2)] = self.tablero[int(x)][int(y)]
+                    self.tablero[int(x)][int(y)] = '   '
                 os.system('cls')
                 aj.printTablero()
                 toWrite = []
