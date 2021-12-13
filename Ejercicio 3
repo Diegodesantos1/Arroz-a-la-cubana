@@ -1,0 +1,23 @@
+import random
+
+print("Nombre de jugador 1")
+jugador1= int(input())
+
+print("Nombre de jugador 2")
+jugador2= int(input())
+
+listanumerosjugador1 = []
+
+num = random.randint(1,6)
+
+listajugador1.append(num)
+
+n=0
+
+while n != (n-1):
+    n+=1
+    num= random.randint(1,6)
+    listajugador1.append(num)
+    print(listajugador1)
+if n == (n-1)
+    print(f"Tu puntuación es {n}")
