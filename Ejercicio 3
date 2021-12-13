@@ -1,22 +1,123 @@
 import random
 
 print("Nombre de jugador 1")
+
 jugador1= str(input())
 
 print("Nombre de jugador 2")
+
 jugador2= str(input())
 
 listajugador1 = []
-n=0
-for i in range(2);
+listajugador2 = []
+for i in range(2):
+
     num = random.randint(1,6)
+
     listajugador1.append(num)
-while num 1 != num2:
-    n+=1
-    num= random.randint(1,6)
-    listajugador1.append(num)
-    valor1=listajugador1.index(n)
-    valor2=listajugador1.index(n-1)
+
+valor1=listajugador1[0]
+
+valor2=listajugador1[1]
+
+if valor1 == valor2:
+
     print(listajugador1)
-if valor1 == valor2
-    print(f"La puntuacion de {jugador1} es {n}")
+    puntuacion1 = valor1
+    print(f"La puntuacion de {jugador1} es {puntuacion1}")
+
+else:
+
+    n = 0
+
+    while valor1 != valor2:
+
+        n += 1
+
+        num = random.randint(1,6)
+
+        listajugador1.append(num)
+
+        valor1=listajugador1[n]
+
+        valor2=listajugador1[n +1]
+
+        print(listajugador1)
+
+
+for i in range(2):
+
+    num = random.randint(1,6)
+
+    listajugador2.append(num)
+
+valor1=listajugador2[0]
+
+valor2=listajugador2[1]
+
+if valor1 == valor2:
+
+    print(listajugador2)
+
+    print(f"La puntuacion de {jugador2} es {valor2}")
+
+else:
+
+    n = 0
+
+    while valor1 != valor2:
+
+        n += 1
+
+        num = random.randint(1,6)
+
+        listajugador2.append(num)
+
+        valor1=listajugador2[n]
+
+        valor2=listajugador2[n +1]
+
+        print(listajugador2)
+
+        if valor1 == valor2:
+
+            print(f"La puntuación de {
+
+        if valor1 == valor2:
+            puntuacion2 = valor1
+            print(f"La puntuación de {jugador2} es {puntuacion2}")
+            
+            
+if puntuacion1 > puntuacion2 :
+     print("Ha ganado {jugador1}
+elif puntuacion1 < puntuacion2:
+    print("Ha ganado {jugador2}
+else:
+    print("Empate")
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+
+
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+
+    
